@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smoke'Em · VR drift and car combat for Meta Quest</title>
+<meta name="description" content="Smoke'Em is a night drift and car-combat game in VR for Meta Quest. Hold the wheel, hold the slide, roll the window down. Solo against bots or with up to four friends.">
+<meta name="theme-color" content="#0B0A0D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- PLACEHOLDER (share preview): when you get a domain, replace https://mayeulhp.github.io/smoke-em-site/ in og:url / og:image / twitter:image below,
+     and swap img/og-placeholder.jpg for real key art (1200 × 630). -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smoke'Em · Lose them in the smoke">
+<meta property="og:description" content="A night drift and car-combat game in VR for Meta Quest. Solo against bots or with up to four friends.">
+<meta property="og:url" content="https://mayeulhp.github.io/smoke-em-site/">
+<meta property="og:image" content="https://mayeulhp.github.io/smoke-em-site/img/og-placeholder.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smoke'Em · Lose them in the smoke">
+<meta name="twitter:description" content="A night drift and car-combat game in VR for Meta Quest.">
+<meta name="twitter:image" content="https://mayeulhp.github.io/smoke-em-site/img/og-placeholder.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&family=Reggae+One&family=Silkscreen:wght@400;700&display=swap">
+<link rel="preload" as="image" href="img/neoosaka.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+<script src="config.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Smoke'Em, back to the top">SMOKE<em>'</em>EM</a>
+    <nav aria-label="Sections">
+      <a href="#modes">Modes</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#press">Press</a>
+    </nav>
+    <div class="actions">
+      <a class="btn small discord-top" data-link="discordUrl" href="#discord">Discord</a>
+      <a class="btn small primary" data-link="storeUrl" href="#top">Store</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- 1 · HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <img class="hero-bg px" src="img/neoosaka.webp" alt="" width="576" height="360" fetchpriority="high">
+  <div class="wrap hero-grid">
+    <div class="kana" aria-hidden="true">スモーケム</div>
+    <div class="glass">
+      <span class="tape">VR · Meta Quest</span>
+      <h1 id="hero-title">Lose them<br>in the smoke</h1>
+      <span class="slogan-jp" lang="ja" aria-hidden="true">煙に巻け。</span>
+      <p class="pitch">Grab the wheel, kick the tail out, roll the window down. A night drift and car-combat game in VR, for one player against the bots or up to four friends.</p>
+      <div class="cta">
+        <a class="btn primary" data-link="storeUrl" href="#top">Get it on Meta Quest</a>
+        <a class="btn" data-link="discordUrl" href="#discord">Join the Discord</a>
+      </div>
+      <p class="platforms"><span data-text="platforms">PLATFORMS TODO</span> · seated VR</p>
+    </div>
+    <div class="jewel-wrap" aria-hidden="true">
+      <div class="jewel">
+        <div class="spine"><span>SMOKE<em>'</em>EM</span><span>SMKM-01986</span></div>
+        <div class="cover">
+          <img class="px" src="img/midnightrun.webp" alt="" width="576" height="360">
+          <div class="strip"><span>VR DRIFT + COMBAT</span><span>1-4P</span></div>
+          <div class="ttl">SMOKE'EM<small>MIDNIGHT EDITION</small></div>
+          <div class="strip"><span>NIGHT / 12AM-5AM</span><span>DISC 1</span></div>
+        </div>
+      </div>
+      <span class="press-start">PRESS START</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · TRAILER -->
+<section class="trailer" aria-labelledby="trailer-title">
+  <div class="wrap">
+    <h2 class="sr" id="trailer-title">Trailer</h2>
+    <!-- Trailer: set trailerYoutubeId in config.js. Nothing loads from YouTube until the visitor presses play. -->
+    <div class="trailer-frame" data-trailer>
+      <img class="px" src="img/driftbattle.webp" alt="" width="576" height="360" loading="lazy">
+      <button type="button" aria-label="Play the trailer (loads YouTube)">
+        <span class="play" aria-hidden="true"></span>
+        <span>Watch the trailer</span>
+        <span class="note">TRAILER TODO · trailerYoutubeId in config.js</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · PITCH -->
+<section id="features" aria-labelledby="pitch-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The idea</span>
+      <h2 id="pitch-title">Drift. Shoot. Ride together.<span class="kana" aria-hidden="true">ドリフト</span></h2>
+    </div>
+    <div class="pillars">
+      <article class="pillar glass">
+        <span class="kana" aria-hidden="true">ハンドル</span>
+        <span class="num">01</span>
+        <h3>Hands on the wheel</h3>
+        <p>Grab the rim, yank the handbrake lever, catch the slide with counter-steer. Real weight transfer, forgiving assists you can tune or switch off. Hold a drift long enough and the multiplier climbs.</p>
+      </article>
+      <article class="pillar glass">
+        <span class="kana" aria-hidden="true">マド</span>
+        <span class="num">02</span>
+        <h3>Window down, gun out</h3>
+        <p>One-handed guns for the driver: pistol, Uzi, sawed-off. Reload off the dash, pull a grenade pin with your teeth. Your tyre smoke is cover: drift, and they can't aim.</p>
+      </article>
+      <article class="pillar glass">
+        <span class="kana" aria-hidden="true">トモダチ</span>
+        <span class="num">03</span>
+        <h3>Bring a friend</h3>
+        <p>Up to four players online, with proximity voice. Ride shotgun with a rifle or a pump-action, lean out of the window, light a cigarette to patch up the car, high-five your driver.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · MODES -->
+<section id="modes" aria-labelledby="modes-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Game modes</span>
+      <h2 id="modes-title">Three ways to own the night<span class="kana" aria-hidden="true">モード</span></h2>
+    </div>
+    <div class="modes">
+      <article class="mode">
+        <div class="pic"><img class="px" src="img/driftbattle.webp" alt="A car sliding sideways through a neon-lit corner in Drift Battle" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ドリフトバトル</span></div>
+        <div class="band"><h3>Drift Battle</h3><p>Two-minute rounds against friends or bots. Chain slides, build the multiplier, bank the points before you hit a wall.</p></div>
+      </article>
+      <article class="mode featured">
+        <span class="flag">The main event</span>
+        <div class="pic"><img class="px" src="img/midnightrun.webp" alt="A pack of hunter cars sliding towards the player in Midnight Run" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ミッドナイトラン</span></div>
+        <div class="band"><h3>Midnight Run</h3><p>A roguelike night from 12 AM to dawn. Every hour, a new arena and a pack of hunter bots. Clear it, pick an upgrade card, survive the boss at 5 AM.</p></div>
+      </article>
+      <article class="mode">
+        <div class="pic"><img class="px" src="img/nightdrive.webp" alt="A mountain road at night winding into the fog in Night Drive" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ナイトドライブ</span></div>
+        <div class="band"><h3>Night Drive</h3><p>An endless mountain road, built as you drive: tunnels, bridges, sleeping villages, jazz on the radio. No clock, no guns.</p></div>
+      </article>
+    </div>
+    <p class="more-modes">Also: <b>Free Drive</b>, <b>Last Stand</b> (three lives, last car rolling) and the <b>Gentleman's Race</b> (three laps, no guns, a full pack of cigarettes, and a ghost of your best lap).</p>
+  </div>
+</section>
+
+<!-- 5 · SCREENSHOTS (placeholders: in-game cards at 576 × 360; swap for 1920 × 1080 captures, same file names or update the src) -->
+<section id="screens" aria-labelledby="screens-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Screens</span>
+      <h2 id="screens-title">Where you'll be sliding<span class="kana" aria-hidden="true">コース</span></h2>
+    </div>
+    <div class="shots">
+      <figure><a class="shot-link" href="img/neoosaka.webp" data-caption="Neo Osaka: a neon city loop, a torii over the straight and one tight hairpin."><img class="px" src="img/neoosaka.webp" alt="Neo Osaka: a city street under a torii gate at dusk" width="576" height="360" loading="lazy"></a><figcaption><b>Neo Osaka</b>A neon city loop and one tight hairpin.</figcaption></figure>
+      <figure><a class="shot-link" href="img/deadmall.webp" data-caption="Dead Mall: the car park of an empty mall at night. Drift anywhere."><img class="px" src="img/deadmall.webp" alt="Dead Mall: an empty mall car park lit by sodium lamps" width="576" height="360" loading="lazy"></a><figcaption><b>Dead Mall</b>An empty car park at night. Drift anywhere.</figcaption></figure>
+      <figure><a class="shot-link" href="img/lookoutpass.webp" data-caption="Lookout Pass: two kilometres of mountain road, hairpins, a tunnel and a dam."><img class="px" src="img/lookoutpass.webp" alt="Lookout Pass: a hairpin on a mountain road above a valley town" width="576" height="360" loading="lazy"></a><figcaption><b>Lookout Pass</b>Two kilometres of touge, a tunnel and a dam.</figcaption></figure>
+      <figure><a class="shot-link" href="img/railyard.webp" data-caption="Rail Yard: a freight yard cut in two by the main line. Mind the train."><img class="px" src="img/railyard.webp" alt="Rail Yard: a freight train passing under a footbridge in a misty yard" width="576" height="360" loading="lazy"></a><figcaption><b>Rail Yard</b>Beat the freight train to the crossing.</figcaption></figure>
+      <figure><a class="shot-link" href="img/hangarrow.webp" data-caption="Hangar Row: a closed airfield. The wrecked plane's wing is a ramp."><img class="px" src="img/hangarrow.webp" alt="Hangar Row: a car in the air off the wing of a wrecked plane" width="576" height="360" loading="lazy"></a><figcaption><b>Hangar Row</b>The wrecked plane's wing is a ramp.</figcaption></figure>
+      <figure><a class="shot-link" href="img/towerpark.webp" data-caption="Tower Park: a gutted multi-storey car park on two levels, with a car lift."><img class="px" src="img/towerpark.webp" alt="Tower Park: a collapsed car park ramp under a red P sign" width="576" height="360" loading="lazy"></a><figcaption><b>Tower Park</b>Two levels, ramps and a car lift.</figcaption></figure>
+    </div>
+    <p class="wip">Work-in-progress captures from the game's menu cards.</p>
+  </div>
+</section>
+
+<!-- 6 · FACT SHEET -->
+<section aria-labelledby="facts-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Fact sheet</span>
+      <h2 id="facts-title">What's in the box<span class="kana" aria-hidden="true">データ</span></h2>
+    </div>
+    <dl class="facts">
+      <div><dt>Platform</dt><dd><span data-text="platforms">PLATFORMS TODO</span></dd></div>
+      <div><dt>Play</dt><dd>Seated VR · Touch controllers or hand tracking</dd></div>
+      <div><dt>Players</dt><dd>Solo against bots, or up to 4 online (plus a spectator)</dd></div>
+      <div><dt>Online</dt><dd>Host and join with a 6-character code · proximity voice chat</dd></div>
+      <div><dt>Crews</dt><dd>One per car, or a driver and a passenger sharing one</dd></div>
+      <div><dt>Cars</dt><dd>4 to drive, rear-wheel or all-wheel drive</dd></div>
+      <div><dt>Places</dt><dd>7 tracks and arenas, plus an endless road</dd></div>
+      <div><dt>Weapons</dt><dd>Pistol, Uzi, sawed-off, AK, pump-action, grenades</dd></div>
+      <div><dt>Radio</dt><dd>An in-car radio with several stations, drum &amp; bass to jazz fusion</dd></div>
+      <div><dt>Look</dt><dd>PS1-style night rendering, built for standalone Quest</dd></div>
+      <div><dt>Comfort</dt><dd>No camera shake · optional vignette and rest frame</dd></div>
+      <div><dt>Shop</dt><dd>Cosmetics only, bought with coins you earn by playing. No pay-to-win.</dd></div>
+      <div><dt>Release</dt><dd><span data-text="releaseDate">RELEASE DATE TODO</span></dd></div>
+      <div><dt>Price</dt><dd><span data-text="price">PRICE TODO</span></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<!-- 7 · DISCORD -->
+<section class="discord" id="discord" aria-labelledby="discord-title">
+  <span class="kana" aria-hidden="true">煙に巻け</span>
+  <div class="wrap">
+    <div class="grow">
+      <h2 id="discord-title">Join the Discord</h2>
+      <p>Playtests, devlogs and a straight line to the developer. Tell us what made you spin.</p>
+    </div>
+    <a class="btn" data-link="discordUrl" href="#discord">Join the Discord</a>
+  </div>
+</section>
+
+<!-- 8 · PRESS -->
+<section id="press" aria-labelledby="press-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Press</span>
+      <h2 id="press-title">Press &amp; contact<span class="kana" aria-hidden="true">プレス</span></h2>
+    </div>
+    <div class="press-grid">
+      <div class="glass">
+        <h3>Smoke'Em at a glance</h3>
+        <ul>
+          <li><b>Developer</b><span data-text="studioName">STUDIO NAME</span>, a one-person studio</li>
+          <li><b>Platform</b><span data-text="platforms">PLATFORMS TODO</span></li>
+          <li><b>Release</b><span data-text="releaseDate">RELEASE DATE TODO</span></li>
+          <li><b>Price</b><span data-text="price">PRICE TODO</span></li>
+          <li><b>Players</b>1 offline · up to 4 online</li>
+          <li><b>Genre</b>VR drifting, car combat</li>
+        </ul>
+      </div>
+      <div class="glass">
+        <h3>Press kit &amp; e-mail</h3>
+        <p>Logos, key art and captures in one download. For keys, interviews or anything else, write to us.</p>
+        <div class="cta">
+          <a class="btn primary" data-link="pressKitUrl" href="#press">Press kit</a>
+        </div>
+        <p>E-mail: <a data-email href="#press">CONTACT E-MAIL TODO</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · FOOTER -->
+<footer>
+  <div class="wrap">
+    <span>© <span data-year>2026</span> <span data-text="studioName">STUDIO NAME</span></span>
+    <nav aria-label="Footer">
+      <a href="privacy/">Privacy</a>
+      <a data-link="discordUrl" href="#discord">Discord</a>
+      <a data-link="storeUrl" href="#top">Meta Quest Store</a>
+    </nav>
+    <p class="fine">Smoke'Em is in development; everything shown is work in progress. This site uses no cookies, no trackers and no analytics. Meta Quest is a trademark of Meta Platforms, Inc.</p>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Screenshot">
+  <img class="px" src="" alt="">
+  <div class="vfoot"><p></p><button class="btn small" type="button">Close</button></div>
+</dialog>
+</body>
+</html>
