@@ -4,7 +4,8 @@ The one-page site for **Smoke'Em**, a VR drift and car-combat game for Meta Ques
 Plain HTML / CSS / a little vanilla JS: no build step, no framework, no cookies, no trackers, no analytics.
 Fonts come from Google Fonts (Barlow, Barlow Semi Condensed, Reggae One, Silkscreen).
 
-Live (GitHub Pages): https://mayeulhp.github.io/smoke-em-site/
+Live: https://smokeem-vr.com/ (privacy policy: https://smokeem-vr.com/privacy/).
+Served by GitHub Pages; https://mayeulhp.github.io/smoke-em-site/ redirects there.
 
 ```
 index.html          the page (hero, trailer, pitch, modes, screens, fact sheet, Discord, press, footer)
@@ -38,26 +39,23 @@ to see what is missing.
 Things that are NOT in `config.js` (search the HTML for `PLACEHOLDER`):
 
 - **Share preview** (`<meta property="og:…">` / `twitter:` in `index.html`): absolute URLs to
-  `https://mayeulhp.github.io/smoke-em-site/…`; change them when you get a domain, and replace
+  `https://smokeem-vr.com/…`; replace
   `img/og-placeholder.jpg` with real key art (1200 × 630).
 - **Screenshots**: `img/*.webp` are the game's 576 × 360 menu cards. Drop in better captures
   (1920 × 1080, with the PSX post pass) under the same names, or edit the `src` in `index.html`.
   They are shown with `image-rendering: pixelated`, so keep them unfiltered.
 - **Japanese decor** (スモーケム, 煙に巻け。, mode katakana) is decoration only, always next to English.
   Have it checked by a Japanese speaker before a public launch.
-- `404.html` has `<base href="/smoke-em-site/">`: change it to `/` on a custom domain.
 
-## Custom domain later
+## Custom domain
 
-1. Buy the domain. Add a file named `CNAME` at the repo root containing just the domain, e.g.
-   `smokeem.example` (or set it in GitHub → Settings → Pages → Custom domain, which writes the file).
-2. DNS at the registrar:
-   - apex (`smokeem.example`): four `A` records to `185.199.108.153`, `185.199.109.153`,
-     `185.199.110.153`, `185.199.111.153` (and optionally `AAAA` to `2606:50c0:8000::153`,
-     `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`);
-   - `www` (or a subdomain like `play.example.com`): a `CNAME` record to `mayeulhp.github.io`.
-3. Wait for DNS, then tick **Enforce HTTPS** in Settings → Pages.
-4. Update the share-preview URLs in `index.html` and the `<base>` in `404.html`.
+The site is served at **smokeem-vr.com** (registered at OVH, OVH DNS):
+
+- `CNAME` file at the repo root: `smokeem-vr.com`.
+- DNS: apex `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`,
+  `AAAA` to `2606:50c0:8000::153` … `2606:50c0:8003::153`; `www` is a `CNAME` to `mayeulhp.github.io.`
+  (GitHub redirects www to the apex). Mail records (MX / SPF) are OVH's and are left alone.
+- HTTPS enforced in Settings → Pages.
 
 All other paths are relative, so the site works both under `/smoke-em-site/` and at a domain root.
 
