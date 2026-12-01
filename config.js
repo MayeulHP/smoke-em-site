@@ -12,7 +12,7 @@ window.SMOKEEM_CONFIG = {
   studioName: "Countersteer Studio",
 
   // Meta Horizon Store page, e.g. "https://www.meta.com/experiences/1234567890/"
-  storeUrl: null,
+  storeUrl: "https://www.meta.com/experiences/smokeem/2568824286972418/",
 
   // Permanent Discord invite (no expiry, no use limit), e.g. "https://discord.gg/xxxxxxx"
   discordUrl: "https://discord.gg/Kp42RQdVQG",
@@ -25,7 +25,7 @@ window.SMOKEEM_CONFIG = {
   contactEmail: "support@smokeem-vr.com",
 
   // Release date or window, e.g. "Early 2027" or "12 March 2027"
-  releaseDate: null,
+  releaseDate: "December 2026",
 
   // Price, e.g. "$14.99" or "Free during alpha"
   price: "Free to play",
