@@ -15,7 +15,7 @@ window.SMOKEEM_CONFIG = {
   storeUrl: null,
 
   // Permanent Discord invite (no expiry, no use limit), e.g. "https://discord.gg/xxxxxxx"
-  discordUrl: null,
+  discordUrl: "https://discord.gg/Kp42RQdVQG",
 
   // YouTube video ID of the trailer, e.g. "dQw4w9WgXcQ" (the part after watch?v=).
   // Loaded from youtube-nocookie.com only when the visitor clicks play.
@@ -28,11 +28,11 @@ window.SMOKEEM_CONFIG = {
   releaseDate: null,
 
   // Price, e.g. "$14.99" or "Free during alpha"
-  price: null,
+  price: "Free to play",
 
   // Headsets, e.g. "Meta Quest 2 · Quest 3 · Quest 3S · Quest Pro"
   // (the current build's manifest lists Quest 2, Quest Pro, Quest 3 and Quest 3S)
-  platforms: null,
+  platforms: "Meta Quest 2 · Quest 3 · Quest 3S · Quest Pro",
 
   // Link to the press kit (.zip or a folder), e.g. "presskit/smokeem-presskit.zip"
   pressKitUrl: null,
