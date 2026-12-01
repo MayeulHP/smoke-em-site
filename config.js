@@ -8,8 +8,8 @@
    ========================================================================== */
 window.SMOKEEM_CONFIG = {
   // Name shown in the footer, press block and privacy policy.
-  // e.g. "Countersteer Studio" (NOT confirmed yet).
-  studioName: null,
+  // Trading name of Mayeul Hechinger (the data controller).
+  studioName: "Countersteer Studio",
 
   // Meta Horizon Store page, e.g. "https://www.meta.com/experiences/1234567890/"
   storeUrl: null,
@@ -22,7 +22,7 @@ window.SMOKEEM_CONFIG = {
   trailerYoutubeId: null,
 
   // Public contact address (press + privacy requests), e.g. "hello@example.com"
-  contactEmail: null,
+  contactEmail: "support@smokeem-vr.com",
 
   // Release date or window, e.g. "Early 2027" or "12 March 2027"
   releaseDate: null,
@@ -39,7 +39,7 @@ window.SMOKEEM_CONFIG = {
 
   // --- Privacy policy (privacy/index.html) --------------------------------
   // Developer / controller name to show in the policy (can be the studio name).
-  privacyDeveloperName: null,
+  privacyDeveloperName: "Mayeul Hechinger",
   // Date the policy was last changed, e.g. "1 December 2026"
-  privacyLastUpdated: null
+  privacyLastUpdated: "1 December 2026"
 };

@@ -4,14 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Smoke'Em</title>
-<meta name="description" content="What data Smoke'Em uses, why, and how you control it.">
+<meta name="description" content="What data Smoke'Em uses, why, who handles it, how long it is kept and how you control it.">
+<link rel="canonical" href="https://smokeem-vr.com/privacy/">
 <meta name="theme-color" content="#0B0A0D">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../css/fonts.css">
 <link rel="stylesheet" href="../css/style.css">
 <script src="../config.js" defer></script>
 <script src="../js/site.js" defer></script>
@@ -26,74 +25,113 @@
   </div>
 </header>
 
-<!-- Adapted from docs/privacy.md in the game repo. Placeholders: studioName, privacyDeveloperName,
-     privacyLastUpdated, contactEmail in config.js (they show as dashed orange TODO markers until set). -->
 <main id="main" class="doc">
   <article class="glass">
     <span class="tape">Privacy</span>
     <h1 style="margin-top:16px">Privacy policy</h1>
-    <p class="meta">Last updated: <span data-text="privacyLastUpdated">LAST-UPDATED DATE TODO</span></p>
-
-    <p>Smoke'Em is a VR driving game made by <span data-text="privacyDeveloperName">DEVELOPER NAME TODO</span> (<span data-text="studioName">STUDIO NAME</span>), "we" below. This page explains what data the game uses, why, and how you control it.</p>
-    <p class="summary"><strong>Short version: play stats are off until you say yes, they never include your name or voice, and you can turn them off and have them deleted at any time.</strong></p>
-
-    <h2>1. Play stats (optional, off until you agree)</h2>
-    <p>The first time you open the game it asks: <em>"Help improve Smoke'Em by sharing anonymous play stats?"</em> Nothing is collected or sent before you answer, and nothing is sent if you answer no. You can change your answer any time in <strong>Settings → Privacy → Share play stats</strong>.</p>
+    <p class="meta">Last updated: 1 December 2026</p>
+    <p>Smoke'Em is a VR driving game for Meta Quest. This page explains what data the game and its website use, why, who else handles it, how long it is kept and how you control it.</p>
+    <p class="summary"><strong>Short version:</strong> play stats, high scores and ghost laps are off until you say yes. We never record your voice. Your coins and purchases are kept on our game server so you don't lose them. You can delete your online data from the game (Settings → Privacy) or by email, for free.</p>
+    <h2>1. Who is responsible</h2>
+    <p>The data controller is <strong>Mayeul Hechinger</strong>, an individual developer based in France, who publishes the game under the trading name Countersteer Studio ("we" and "us" below).</p>
+    <ul>
+      <li>Privacy questions and data requests: <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong></li>
+      <li>Other support: <strong><a href="mailto:support@smokeem-vr.com">support@smokeem-vr.com</a></strong></li>
+    </ul>
+    <h2>2. Play stats (optional, off until you agree)</h2>
+    <p>The first time you open the game it asks whether you want to share play stats. Nothing is collected or sent before you answer, and nothing is sent if you answer no. You can change your answer at any time in <strong>Settings → Privacy → Share play stats</strong>.</p>
     <p>If you say yes, the game sends:</p>
     <ul>
       <li><strong>Sessions:</strong> when you start and stop playing, how many minutes you played, the game version, your headset model, whether you play in VR or on a flat screen, and your hand-tracking setting.</li>
-      <li><strong>Rounds:</strong> for each finished round or race: the game mode, the track, the number of players, spectators and AI cars, the AI level, how long the round lasted, your final place, the coins you earned, and whether you played offline, hosted or joined (and as a driver or a passenger).</li>
-      <li><strong>Menu choices</strong> that shape the game: game mode, track, number and level of AI cars, assist preset, pedal and gun-hand settings, hand tracking, crew and friendly-fire settings.</li>
+      <li><strong>Rounds:</strong> for each finished round or run: the game mode, the track, the number of players, spectators and AI cars, the AI level, how long it lasted, your final place, the coins you earned, and whether you played offline, hosted or joined (and as a driver or a passenger).</li>
+      <li><strong>Menu choices</strong> that shape the game: mode, track, number and level of AI cars, assist preset, controls settings, hand tracking, crew and friendly-fire settings.</li>
       <li><strong>Midnight Run:</strong> how many hours of the night a run cleared, whether it reached dawn, crew size and which upgrades were taken.</li>
-      <li><strong>Cosmetics:</strong> which cosmetic item (gloves, paint, smoke colour...) you equip or buy with in-game coins, and its price in coins. There is no real-money purchase in the game.</li>
+      <li><strong>Cosmetics:</strong> which cosmetic item you equip or buy with coins, and its price in coins.</li>
       <li><strong>Unity's standard data</strong> that comes with the analytics service: device and operating system details (model, OS version, memory, screen), the app's start and end, and a country estimated by Unity from your connection. We do not receive your IP address.</li>
     </ul>
-    <p>All of this is tied to a <strong>random ID</strong> created on your headset (and, if you play online, the anonymous player ID described in section 2). It is not linked to your Meta account, your name, your email or your in-game name.</p>
-    <p><strong>Why:</strong> to learn which modes, tracks and settings people actually play, where the game is too hard or too easy, and what to build next. We do not sell this data, use it for advertising or share it with anyone except the processor below.</p>
-    <p><strong>Who processes it:</strong> Unity Technologies (Unity Gaming Services Analytics) stores and processes the data on our behalf as our data processor. See <a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>.</p>
-    <p><strong>How long:</strong> raw events are kept for the retention period of Unity Analytics (set by Unity, see their documentation) and are then deleted; we only keep aggregated numbers (for example "rounds played per mode per day") after that.</p>
-
-    <h2>1b. High scores with friends (only with play stats on)</h2>
-    <p>When play stats are on, the game also keeps <strong>friends' high scores</strong> on Unity Leaderboards: at the end of a finished Gymkhana run, a Drift Battle round you drove, or a Midnight Run, it sends <strong>your score and your in-game name</strong> (letters and digits only) with your anonymous Unity player ID. To show you how you compare, it reads the best scores of the players you have been in an online game with (their IDs are remembered on your headset only, up to 200) or, if there are none yet, the top 3 scores. Your name and best scores can be seen by other players of the game. With play stats off <strong>nothing is sent or read</strong>. Processed by Unity Technologies (Unity Gaming Services Leaderboards) as our processor.</p>
-
-    <h2>2. Online play and voice chat (only when you play online)</h2>
+    <p>These events are tied to a random ID created on your headset (and, if you play online, your Unity player ID, see section 4). They do not contain your name, your email or your voice.</p>
+    <p><strong>Why:</strong> to learn which modes, tracks and settings people play, where the game is too hard or too easy, and what to build next. We do not sell this data or use it for advertising.</p>
+    <p><strong>Legal basis:</strong> your consent. You can withdraw it at any time (see section 10).</p>
+    <h2>3. High scores and ghost laps (only with play stats on)</h2>
+    <p>When play stats are on, the game also uses Unity's online services for scores:</p>
     <ul>
-      <li><strong>Online games</strong> run through Unity's relay and session services. To connect you, the game signs in to Unity Authentication <strong>anonymously</strong>: it creates a random player ID, with no account, email or password. Your in-game name (which you choose, default "PLAYER") is shown only to the players in your game.</li>
-      <li><strong>Voice chat</strong> uses Unity Vivox. Your voice is streamed live to the other players in your game while your microphone is on. <strong>We do not record, store or listen to voice chat.</strong> You can turn the microphone off in <strong>Settings → Driving → Microphone</strong>.</li>
-      <li><strong>Meta Quest features</strong> (Meta Horizon Platform). The game uses your Meta account to:
-        <ul>
-          <li>check that you own the game (entitlement check);</li>
-          <li>read your <strong>Meta user ID and username</strong>: the username becomes your in-game name if you never chose one (you can change it at any time); the ID is used only on your headset to talk to Meta's services and is <strong>not sent to us or to other players</strong>;</li>
-          <li>show your online game as <strong>joinable</strong> to your Meta friends while you host or play online (group presence: the game's 6-character join code, nothing else), and open Meta's <strong>invite panel</strong> when you choose INVITE FRIENDS, so you can invite friends and they can join you from the invitation (deep linking).</li>
-        </ul>
-        This data is handled by Meta under Meta's own privacy policy; we do not store it.</li>
+      <li><strong>High scores:</strong> at the end of a finished round or run, the game sends your score and your in-game name (letters and digits only) with your Unity player ID to Unity Leaderboards. Your name and best scores can be seen by <strong>every player of the game</strong> (top scores) and by the players you have played online with.</li>
+      <li><strong>Ghost laps:</strong> in Gentleman's Race, your best lap on each track (your car's path and your in-game name) is saved in Unity Cloud Save as public data, so the players you have played online with can race against it.</li>
     </ul>
-
-    <h2>3. Data that stays on your headset</h2>
-    <p>Your settings, your in-game name, your coin balance and the list of players you have played online with are saved only on your headset (they are not sent to us, except your name with your high scores when play stats are on: see 1b). Uninstalling the game removes them.</p>
-
-    <h2>4. Your choices and rights</h2>
+    <p>With play stats off, nothing is sent or read for these features. Turning play stats off does not remove scores and ghost laps already saved: use <strong>Delete my online data</strong> (section 10) or email us.</p>
+    <p><strong>Legal basis:</strong> your consent (the same answer as play stats).</p>
+    <h2>4. Your game account</h2>
+    <p>When you play online or use coins, the game signs you in to <strong>Unity Authentication</strong>. This creates a Unity player ID; there is no email or password. On a Meta Quest this player ID is <strong>linked to your Meta account</strong>, so the same account is found again after a reinstall or on a new headset.</p>
+    <p><strong>Legal basis:</strong> needed to provide the online features and coins you use (contract).</p>
+    <h2>5. Coins, cosmetics and coin purchases</h2>
+    <p>Coins and the cosmetics you buy with them are kept on our game server, so they can't be lost or faked and come back after a reinstall. This works whether play stats are on or off.</p>
     <ul>
-      <li><strong>Turn play stats off:</strong> Settings → Privacy → Share play stats → OFF. The game stops collecting at once and <strong>asks Unity to delete the play stats already sent from your headset</strong>.</li>
-      <li><strong>Questions, access or deletion requests:</strong> e-mail <a data-email href="#contact">CONTACT E-MAIL TODO</a>, or open an issue at <a href="https://github.com/MayeulHP/smokeem-legal/issues">github.com/MayeulHP/smokeem-legal/issues</a>. If you are in the EU / UK you have the right to access, correct, delete and object to the processing of your data, and to complain to your data protection authority.</li>
-      <li>Play stats are based on your <strong>consent</strong> (GDPR art. 6(1)(a)); online play, voice and the Meta Quest features need the data in section 2 to work at all (art. 6(1)(b)).</li>
+      <li><strong>What is stored:</strong> your coin balance, the cosmetics you own, technical ids of the coin changes the game sent (so none counts twice) and the totals you earned, spent and bought. This is saved in Unity Cloud Save under your Unity player ID.</li>
+      <li><strong>Coin purchases:</strong> coin packs are sold by Meta in the Meta Horizon Store. Meta handles the payment and we never see your payment details. To add the coins, our server sends Meta your <strong>Meta user ID</strong>, a one-time proof from your headset and the purchase id, to check the purchase and mark it as used. We keep the purchase id, the pack, the number of coins and the Unity player ID it was added to, so a purchase is never added twice.</li>
+      <li><strong>Fair play:</strong> coin gains above normal limits are capped, and the capped amounts are logged by our server so we can spot cheating.</li>
     </ul>
-
-    <h2>5. Children</h2>
-    <p>Smoke'Em is meant for players aged <strong>13 and over</strong> (it contains cartoon violence and in-game smoking). We do not knowingly collect data from children under 13. If you believe a child under 13 has shared play stats, contact us and we will have them deleted.</p>
-
-    <h2>6. Changes</h2>
-    <p>If what we collect changes, we will update this page and, for anything new in play stats, ask again in the game.</p>
-
+    <p><strong>Legal bases:</strong> providing the coins and items you earned or paid for (contract); keeping purchase records (legal obligation); capping and logging suspicious coin gains (our legitimate interest in a fair game).</p>
+    <h2>6. Online play, voice chat and reporting</h2>
+    <ul>
+      <li><strong>Online games</strong> run through Unity's Relay and Sessions services, which handle your connection details (such as your IP address) to connect you to the other players.</li>
+      <li><strong>What other players see:</strong> your in-game name, your car's licence plate text, the look of your car and avatar, and, while you play, the position of your head and hands so your avatar moves. This movement data is sent live to the other players in your game; it is not recorded and does not reach us. Names and plates that the game's word filter rejects are hidden on the other players' headsets.</li>
+      <li><strong>Public games:</strong> if you host a public game, your in-game name, the game mode, track, number of players and your server region are listed for other players of the same game version. Private games can only be joined with their code or an invite.</li>
+      <li><strong>Removing players:</strong> the host of a game can remove a player. The removed player's Unity player ID is kept by the host's game until that game ends, so they can't rejoin it; it is not stored anywhere else.</li>
+      <li><strong>Voice chat</strong> uses Unity Vivox. While your microphone is on, your voice is streamed live to the players in your game; Vivox handles your connection details to carry it. <strong>We do not record, store or listen to voice chat.</strong> In public games, people you don't know may hear you, so your microphone starts <strong>off</strong> there until you turn it on. You can mute any player for yourself from the player list, and turn your microphone off in <strong>Settings → Sound → Microphone</strong>.</li>
+      <li><strong>Reporting:</strong> you can report a player with the Meta Quest Report button or REPORT on their row in the player list. To make this possible, each player's Meta user ID is sent to the other players' headsets in the same online game; it is never shown. The report goes to Meta through Meta's own form, with the reported player's ID, their in-game name, the game version, whether the game was public, and anything Meta adds (for example an optional video). Meta handles it under its own policies and may share it with us so we can act on it.</li>
+    </ul>
+    <p><strong>Legal bases:</strong> online play and voice are needed to provide the game you chose to play (contract); reporting and removing players serve our legitimate interest, and yours, in keeping games safe.</p>
+    <h2>7. Meta Quest features</h2>
+    <p>The game uses your Meta account (Meta Horizon Platform) to:</p>
+    <ul>
+      <li>check that you own the game (entitlement check);</li>
+      <li>read your Meta user ID and username: the username becomes your in-game name if you never chose one (you can change it at any time);</li>
+      <li>show your online game as joinable to your Meta friends while you play online (group presence: the game's 6-character join code), and open Meta's invite panel when you choose INVITE FRIENDS, so friends can join you from the invitation.</li>
+    </ul>
+    <p>Your Meta user ID is sent to Meta by our server when you buy coins (section 5) and to the other players in your game for reporting (section 6). Meta handles this data under its own privacy policy.</p>
+    <h2>8. Data that stays on your headset</h2>
+    <p>Your settings, your in-game name, a copy of your coins and cosmetics (so the game works offline) and the list of players you have played online with (their Unity player IDs and names, up to 200) are saved on your headset. Test builds given to testers may also save replays of sessions on the headset; they are never sent to us. Uninstalling the game removes all of this.</p>
+    <h2>9. Who else handles your data</h2>
+    <p>We use these providers. They act as our processors, or as separate controllers for their own services:</p>
+    <ul>
+      <li><strong>Unity Technologies</strong> (Unity Gaming Services: Analytics, Authentication, Cloud Save, Cloud Code, Leaderboards, Relay, Sessions, and <strong>Vivox</strong> for voice chat). Privacy policy: <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></li>
+      <li><strong>Meta Platforms</strong> (ownership check, Meta account link, invites and presence, coin pack sales, reports). Privacy policy: <a href="https://www.meta.com/legal/privacy-policy/">www.meta.com/legal/privacy-policy/</a></li>
+      <li><strong>GitHub</strong> (hosts the smokeem-vr.com website, see section 13). Privacy statement: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+    </ul>
+    <p>We do not sell your data and do not share it with advertisers.</p>
+    <p><strong>Transfers outside the EU:</strong> these providers may process data outside the European Union, including in the United States. Such transfers rely on the safeguards the GDPR provides, such as the European Commission's standard contractual clauses or the EU-US Data Privacy Framework where the provider is certified under it.</p>
+    <h2>10. How long we keep data, and how to delete it</h2>
+    <ul>
+      <li><strong>Play stats:</strong> for as long as Unity Analytics keeps raw events for our project, then only totals that no longer identify anyone. Turning play stats off deletes them (see below).</li>
+      <li><strong>Account, coins and cosmetics:</strong> as long as your account exists.</li>
+      <li><strong>Purchase records</strong> (purchase id, pack, coins, Unity player ID): as long as the law requires us to keep accounting records (in France, up to 10 years), even after you delete your account.</li>
+      <li><strong>High scores and ghost laps:</strong> until you delete them or the game's online services shut down.</li>
+      <li><strong>Logs of capped coin gains:</strong> only as long as Unity keeps our server's logs.</li>
+    </ul>
+    <p><strong>Ways to delete your data (always free):</strong></p>
+    <ul>
+      <li><strong>Turn play stats off:</strong> Settings → Privacy → Share play stats → OFF. The game stops collecting at once and asks Unity to delete the play stats already sent.</li>
+      <li><strong>Delete my online data:</strong> Settings → Privacy → Delete my online data. This deletes your coins, owned cosmetics and ghost laps on our server, turns play stats off and asks Unity to delete them, deletes your Unity account and its link to your Meta account, and clears the copies on your headset. Your <strong>high scores</strong> can't be deleted by the game itself: the request is recorded and we remove them by hand. Purchase records are kept as explained above. You lose your coins and items for good.</li>
+      <li><strong>By email:</strong> write to <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong> with your in-game name (and, if you can, the date you last played). We will delete your online data, including high scores, within one month.</li>
+    </ul>
+    <h2>11. Your rights</h2>
+    <p>Under the GDPR you have the right to access your data, have it corrected or deleted, restrict or object to its processing, receive it in a portable format, and withdraw your consent at any time (this does not affect what was done before). To use these rights, email <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong>. We answer within one month.</p>
+    <p>You can also complain to a data protection authority. In France this is the <strong>CNIL</strong> (<a href="https://www.cnil.fr">www.cnil.fr</a>); you can also contact the authority of the EU country where you live.</p>
+    <h2>12. Children</h2>
+    <p>Smoke'Em is for players aged <strong>13 and over</strong>. It shows violence (shooting) and tobacco use. We do not knowingly collect data from children under 13. If you believe a child under 13 has shared data with us, email <a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a> and we will delete it.</p>
+    <h2>13. Our website</h2>
+    <p>The smokeem-vr.com website is hosted by GitHub Pages. GitHub logs visitors' IP addresses for security (see GitHub's privacy statement). The site uses no cookies, trackers or analytics, and its fonts are served from the site itself. The trailer loads from YouTube (youtube-nocookie.com) only if you click play on it.</p>
+    <h2>14. Changes</h2>
+    <p>If what we collect changes, we will update this page and its date. For anything new that needs your consent, the game will ask you again.</p>
     <h2 id="contact">Contact</h2>
-    <p><span data-text="studioName">STUDIO NAME</span>. E-mail: <a data-email href="#contact">CONTACT E-MAIL TODO</a> · Issues: <a href="https://github.com/MayeulHP/smokeem-legal/issues">github.com/MayeulHP/smokeem-legal/issues</a></p>
+    <p>Mayeul Hechinger (Countersteer Studio), France. Privacy: <a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a>. Support: <a href="mailto:support@smokeem-vr.com">support@smokeem-vr.com</a>.</p>
     <p style="margin-top:28px"><a href="../">← Back to Smoke'Em</a></p>
   </article>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span data-year>2026</span> <span data-text="studioName">STUDIO NAME</span></span>
+    <span>© <span data-year>2026</span> Mayeul Hechinger (Countersteer Studio)</span>
     <nav aria-label="Footer"><a href="../">Home</a><a href="./">Privacy</a></nav>
     <p class="fine">This site uses no cookies, no trackers and no analytics.</p>
   </div>

@@ -2,14 +2,14 @@
 
 The one-page site for **Smoke'Em**, a VR drift and car-combat game for Meta Quest, plus its privacy policy.
 Plain HTML / CSS / a little vanilla JS: no build step, no framework, no cookies, no trackers, no analytics.
-Fonts come from Google Fonts (Barlow, Barlow Semi Condensed, Reggae One, Silkscreen).
+Fonts (Barlow, Barlow Semi Condensed, Reggae One, Silkscreen, SIL OFL) are self-hosted in `fonts/` (`css/fonts.css`): no request goes to Google.
 
 Live: https://smokeem-vr.com/ (privacy policy: https://smokeem-vr.com/privacy/).
 Served by GitHub Pages; https://mayeulhp.github.io/smoke-em-site/ redirects there.
 
 ```
 index.html          the page (hero, trailer, pitch, modes, screens, fact sheet, Discord, press, footer)
-privacy/index.html  privacy policy  → /privacy/
+privacy/index.html  privacy policy  → /privacy/ (same text as docs/privacy.md in the game repo; edit both)
 404.html            "Lost in the smoke"
 config.js           ALL the placeholders (see below)
 js/site.js          fills placeholders, trailer click-to-load, screenshot viewer
@@ -27,14 +27,14 @@ to see what is missing.
 
 | key | where it shows |
 | --- | --- |
-| `studioName` | footer ©, press block, privacy policy ("STUDIO NAME") |
+| `studioName` | footer ©, press block |
 | `storeUrl` | top-bar Store button, hero button, footer |
 | `discordUrl` | top-bar Discord button, hero button, Discord band, footer |
 | `trailerYoutubeId` | the 16:9 trailer frame (only the ID, e.g. `dQw4w9WgXcQ`; loads youtube-nocookie.com on click) |
-| `contactEmail` | press block, privacy policy (sections 4 and Contact) |
+| `contactEmail` | press block |
 | `releaseDate`, `price`, `platforms` | hero line, fact sheet, press block |
 | `pressKitUrl` | Press kit button (put a zip in the repo, e.g. `presskit/smokeem.zip`, and use that relative path) |
-| `privacyDeveloperName`, `privacyLastUpdated` | top of the privacy policy |
+| `privacyDeveloperName`, `privacyLastUpdated` | unused (the policy text is written in privacy/index.html) |
 
 Things that are NOT in `config.js` (search the HTML for `PLACEHOLDER`):
 
