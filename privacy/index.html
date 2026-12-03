@@ -29,9 +29,14 @@
   <article class="glass">
     <span class="tape">Privacy</span>
     <h1 style="margin-top:16px">Privacy policy</h1>
-    <p class="meta">Last updated: 1 December 2026</p>
+    <p class="meta">Last updated: 3 December 2026</p>
     <p>Smoke'Em is a VR driving game for Meta Quest. This page explains what data the game and its website use, why, who else handles it, how long it is kept and how you control it.</p>
     <p class="summary"><strong>Short version:</strong> play stats, high scores and ghost laps are off until you say yes. We never record your voice. Your coins and purchases are kept on our game server so you don't lose them. You can delete your online data from the game (Settings → Privacy) or by email, for free.</p>
+    <h2 id="delete">How to delete your data</h2>
+    <ul>
+      <li><strong>In the game:</strong> Settings → Privacy → <strong>Delete my online data</strong>. It deletes your game account, coins, cosmetics, ghost laps, play stats and the link to your Meta user ID (details in section 10).</li>
+      <li><strong>By email:</strong> write to <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong>. We delete your online data, including high scores, within 30 days.</li>
+    </ul>
     <h2>1. Who is responsible</h2>
     <p>The data controller is <strong>Mayeul Hechinger</strong>, an individual developer based in France, who publishes the game under the trading name Countersteer Studio ("we" and "us" below).</p>
     <ul>
@@ -81,14 +86,57 @@
       <li><strong>Reporting:</strong> you can report a player with the Meta Quest Report button or REPORT on their row in the player list. To make this possible, each player's Meta user ID is sent to the other players' headsets in the same online game; it is never shown. The report goes to Meta through Meta's own form, with the reported player's ID, their in-game name, the game version, whether the game was public, and anything Meta adds (for example an optional video). Meta handles it under its own policies and may share it with us so we can act on it.</li>
     </ul>
     <p><strong>Legal bases:</strong> online play and voice are needed to provide the game you chose to play (contract); reporting and removing players serve our legitimate interest, and yours, in keeping games safe.</p>
-    <h2>7. Meta Quest features</h2>
-    <p>The game uses your Meta account (Meta Horizon Platform) to:</p>
+    <h2 id="meta-platform-features">7. Meta Quest platform features</h2>
+    <p>The game uses these features of the Meta Horizon Platform (Meta Platform SDK). For each one, here is exactly what we receive, what we use it for, who else sees it, where it is kept and how long, and how to delete it. When the game starts it also asks Meta to confirm that you own the game (entitlement check); we only receive a yes or no, and nothing is stored.</p>
+    <h3>User ID</h3>
     <ul>
-      <li>check that you own the game (entitlement check);</li>
-      <li>read your Meta user ID and username: the username becomes your in-game name if you never chose one (you can change it at any time);</li>
-      <li>show your online game as joinable to your Meta friends while you play online (group presence: the game's 6-character join code), and open Meta's invite panel when you choose INVITE FRIENDS, so friends can join you from the invitation.</li>
+      <li><strong>What we receive:</strong> your Meta user ID for this app (a number Meta creates per app; it is not your email or real name).</li>
+      <li><strong>What we use it for:</strong> (1) to sign you in to your game account (Unity Authentication links your Unity player ID to it, so your coins and cosmetics come back after a reinstall or on a new headset); (2) to check coin pack purchases with Meta (see In-app purchases); (3) so another player can report you to Meta with Meta's report form.</li>
+      <li><strong>Who else sees it:</strong> Unity (the account link). The other players in the same online game receive it on their headsets, only so Meta's report form can name you; it is never shown and they do not keep it after the game. It is never shown on screen or published.</li>
+      <li><strong>Where and how long:</strong> the account link is kept by Unity Authentication until you delete your account. It is also saved with each coin purchase record (see In-app purchases).</li>
+      <li><strong>How to delete it:</strong> Settings → Privacy → <strong>Delete my online data</strong> deletes your Unity account and its link to your Meta user ID. Purchase records are kept as the law requires (section 10).</li>
     </ul>
-    <p>Your Meta user ID is sent to Meta by our server when you buy coins (section 5) and to the other players in your game for reporting (section 6). Meta handles this data under its own privacy policy.</p>
+    <h3>User profile</h3>
+    <ul>
+      <li><strong>What we receive:</strong> your Meta username (alias). We do not read your real name, profile picture, email or any other profile data.</li>
+      <li><strong>What we use it for:</strong> if you never chose an in-game name, the game takes your username (letters and digits only, at most 10) as your starting in-game name. You can change it at any time.</li>
+      <li><strong>Who else sees it:</strong> the username itself is not sent anywhere. Your in-game name (whatever it is) is shown to the players you play with and, if play stats are on, on the high-score boards (sections 3 and 6).</li>
+      <li><strong>Where and how long:</strong> the in-game name is saved on your headset until you change it or uninstall.</li>
+      <li><strong>How to delete it:</strong> change your name in the game, uninstall, or use <strong>Delete my online data</strong> (which also asks us to remove your name from the high scores).</li>
+    </ul>
+    <h3>Friends</h3>
+    <ul>
+      <li><strong>What we receive:</strong> nothing. The game does not read your Meta friends or followers list.</li>
+      <li><strong>How it is involved:</strong> when you choose INVITE FRIENDS, Meta's own invite panel shows your Meta friends so you can pick who to invite, and Meta shows your joinable game to them (see Invites). Meta does this on its side; the list never reaches the game or us.</li>
+      <li><strong>Who else sees it, where, how long:</strong> only Meta, under Meta's privacy policy.</li>
+      <li><strong>How to delete it:</strong> there is nothing of yours to delete on our side. You can manage your Meta friends and who sees your activity in your Meta account settings.</li>
+    </ul>
+    <h3>Invites</h3>
+    <ul>
+      <li><strong>What we send to Meta:</strong> while you play an online game (as host or guest), the game tells Meta that you are in the game's lobby, gives Meta the game's 6-character join code, and says whether the game still has a free seat (Meta calls this group presence). It is cleared when you go offline or leave. When you choose INVITE FRIENDS, the game opens Meta's invite panel; Meta sends the invitations you pick.</li>
+      <li><strong>What we use it for:</strong> so your Meta friends can see your game and join it from an invitation.</li>
+      <li><strong>Who else sees it:</strong> Meta and the friends Meta shows it to. We do not receive who you invited.</li>
+      <li><strong>Where and how long:</strong> the presence is held by Meta only while you play online; we store nothing.</li>
+      <li><strong>How to delete it:</strong> leave the online game (presence is cleared), or remove the game's access to your Meta account (below).</li>
+    </ul>
+    <h3>Deep linking</h3>
+    <ul>
+      <li><strong>What we receive:</strong> when you open the game from an invitation or from a friend's game, Meta gives the game the join code of that game (and the name of the game's lobby destination).</li>
+      <li><strong>What we use it for:</strong> only to join that game. The code is not stored or sent anywhere else.</li>
+      <li><strong>Who else sees it:</strong> nobody but the host of the game you join (as for any join).</li>
+      <li><strong>Where and how long:</strong> used once, never stored.</li>
+      <li><strong>How to delete it:</strong> nothing to delete.</li>
+    </ul>
+    <h3>In-app purchases</h3>
+    <ul>
+      <li><strong>What we receive:</strong> the coin packs on sale and their price in your currency, and, when you buy one, the purchase id and the pack (SKU). Meta handles the payment; we never see your card, payment details, address or billing name.</li>
+      <li><strong>What we use it for:</strong> to add the coins you paid for. Our server sends Meta your Meta user ID, a one-time proof from your headset and the purchase, checks that the purchase is yours and not yet used, adds the coins to your account and marks the purchase as used (consumed) with Meta. A purchase whose coins never arrived (for example the game closed) is found again the next time you start the game.</li>
+      <li><strong>Who else sees it:</strong> Meta (the seller) and Unity (which runs our server and stores the record).</li>
+      <li><strong>Where and how long:</strong> a purchase record (purchase id, pack, number of coins, your Unity player ID and your Meta user ID) is kept on our server in Unity Cloud Save as long as French law requires us to keep accounting records (up to 10 years), so that a purchase is never added twice.</li>
+      <li><strong>How to delete it:</strong> <strong>Delete my online data</strong> deletes your coins and account; the purchase record itself is kept for the legal period above, then deleted. Meta keeps its own purchase history under Meta's policies.</li>
+    </ul>
+    <h3>Removing the game's access to your Meta account</h3>
+    <p>You can remove Smoke'Em's access to your Meta account at any time from your Meta account settings (the list of apps connected to your account), or by uninstalling the game. The game then stops receiving any of the data above. This does not delete what we already hold: use <strong>Delete my online data</strong> or email us for that (section 10).</p>
     <h2>8. Data that stays on your headset</h2>
     <p>Your settings, your in-game name, a copy of your coins and cosmetics (so the game works offline) and the list of players you have played online with (their Unity player IDs and names, up to 200) are saved on your headset. Test builds given to testers may also save replays of sessions on the headset; they are never sent to us. Uninstalling the game removes all of this.</p>
     <h2>9. Who else handles your data</h2>
@@ -104,15 +152,16 @@
     <ul>
       <li><strong>Play stats:</strong> for as long as Unity Analytics keeps raw events for our project, then only totals that no longer identify anyone. Turning play stats off deletes them (see below).</li>
       <li><strong>Account, coins and cosmetics:</strong> as long as your account exists.</li>
-      <li><strong>Purchase records</strong> (purchase id, pack, coins, Unity player ID): as long as the law requires us to keep accounting records (in France, up to 10 years), even after you delete your account.</li>
+      <li><strong>Purchase records</strong> (purchase id, pack, coins, Unity player ID, Meta user ID): as long as the law requires us to keep accounting records (in France, up to 10 years), even after you delete your account.</li>
       <li><strong>High scores and ghost laps:</strong> until you delete them or the game's online services shut down.</li>
       <li><strong>Logs of capped coin gains:</strong> only as long as Unity keeps our server's logs.</li>
     </ul>
     <p><strong>Ways to delete your data (always free):</strong></p>
     <ul>
+      <li><strong>Delete my online data (in the game):</strong> Settings → Privacy → <strong>Delete my online data</strong> (you must be offline, not in an online game). It deletes, on our server: your coins, owned cosmetics, ghost laps and every other item saved for your account; it turns play stats off and asks Unity to delete the play stats already sent; it deletes your Unity account and its link to your Meta user ID; and it clears the copies on your headset (coins, cosmetics, the list of players you met, saved laps). Your <strong>high scores</strong> can't be deleted by the game itself: the request is recorded and we remove them by hand. Purchase records are kept as explained above. You lose your coins and items for good.</li>
+      <li><strong>By email:</strong> write to <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong> with your in-game name (and, if you can, the date you last played). We delete your online data within <strong>30 days</strong>: account, coins, cosmetics, ghost laps, play stats, and we remove your high-score entries by hand. Purchase records are kept for the legal period above, then deleted. We confirm by email when it is done.</li>
       <li><strong>Turn play stats off:</strong> Settings → Privacy → Share play stats → OFF. The game stops collecting at once and asks Unity to delete the play stats already sent.</li>
-      <li><strong>Delete my online data:</strong> Settings → Privacy → Delete my online data. This deletes your coins, owned cosmetics and ghost laps on our server, turns play stats off and asks Unity to delete them, deletes your Unity account and its link to your Meta account, and clears the copies on your headset. Your <strong>high scores</strong> can't be deleted by the game itself: the request is recorded and we remove them by hand. Purchase records are kept as explained above. You lose your coins and items for good.</li>
-      <li><strong>By email:</strong> write to <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong> with your in-game name (and, if you can, the date you last played). We will delete your online data, including high scores, within one month.</li>
+      <li><strong>Remove the game's access to your Meta account:</strong> from your Meta account settings (the list of apps connected to your account), or by uninstalling the game (section 7).</li>
     </ul>
     <h2>11. Your rights</h2>
     <p>Under the GDPR you have the right to access your data, have it corrected or deleted, restrict or object to its processing, receive it in a portable format, and withdraw your consent at any time (this does not affect what was done before). To use these rights, email <strong><a href="mailto:privacy@smokeem-vr.com">privacy@smokeem-vr.com</a></strong>. We answer within one month.</p>
