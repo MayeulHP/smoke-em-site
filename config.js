@@ -8,7 +8,7 @@
    ========================================================================== */
 window.SMOKEEM_CONFIG = {
   // Name shown in the footer, press block and privacy policy.
-  // Trading name of Mayeul Hechinger (the data controller).
+  // Trading name of Mayeul Hechinger--Pascot (the data controller).
   studioName: "Countersteer Studio",
 
   // Meta Horizon Store page, e.g. "https://www.meta.com/experiences/1234567890/"
@@ -39,7 +39,7 @@ window.SMOKEEM_CONFIG = {
 
   // --- Privacy policy (privacy/index.html) --------------------------------
   // Developer / controller name to show in the policy (can be the studio name).
-  privacyDeveloperName: "Mayeul Hechinger",
+  privacyDeveloperName: "Mayeul Hechinger--Pascot",
   // Date the policy was last changed, e.g. "1 December 2026"
   privacyLastUpdated: "1 December 2026"
 };
