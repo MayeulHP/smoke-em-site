@@ -235,3 +235,7 @@ footer .fine { flex-basis: 100%; font-size: 13.5px; }
 .lost .hero-bg { opacity: .5; }
 .lost .glass { padding: 32px; max-width: 520px; margin: 40px var(--gutter); display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
 .lost h1 { font-size: clamp(40px, 7vw, 68px); }
+/* press kit page */
+.doc.press { max-width: 1000px; }
+.doc.press .facts { margin-bottom: 8px; }
+.doc.press .shots { margin-top: 6px; }

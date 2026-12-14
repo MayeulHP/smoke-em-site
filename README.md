@@ -9,6 +9,7 @@ Served by GitHub Pages; https://mayeulhp.github.io/smoke-em-site/ redirects ther
 
 ```
 index.html          the page (hero, trailer, pitch, modes, screens, fact sheet, Discord, press, footer)
+press/index.html    press kit (fact sheet, descriptions, features, screenshots in press/img/)
 privacy/index.html  privacy policy  → /privacy/ (same text as docs/privacy.md in the game repo; edit both)
 404.html            "Lost in the smoke"
 config.js           ALL the placeholders (see below)
@@ -33,7 +34,7 @@ to see what is missing.
 | `trailerYoutubeId` | the 16:9 trailer frame (only the ID, e.g. `dQw4w9WgXcQ`; loads youtube-nocookie.com on click) |
 | `contactEmail` | press block |
 | `releaseDate`, `price`, `platforms` | hero line, fact sheet, press block |
-| `pressKitUrl` | Press kit button (put a zip in the repo, e.g. `presskit/smokeem.zip`, and use that relative path) |
+| `pressKitUrl` | Press kit button (now `press/`, the press kit page; TODO there: full-size screenshots, logo, key art, trailer) |
 | `privacyDeveloperName`, `privacyLastUpdated` | unused (the policy text is written in privacy/index.html) |
 
 Things that are NOT in `config.js` (search the HTML for `PLACEHOLDER`):

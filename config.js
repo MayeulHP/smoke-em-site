@@ -34,8 +34,8 @@ window.SMOKEEM_CONFIG = {
   // (the current build's manifest lists Quest 2, Quest Pro, Quest 3 and Quest 3S)
   platforms: "Meta Quest 2 · Quest 3 · Quest 3S · Quest Pro",
 
-  // Link to the press kit (.zip or a folder), e.g. "presskit/smokeem-presskit.zip"
-  pressKitUrl: null,
+  // Link to the press kit page (press/index.html), or a .zip
+  pressKitUrl: "press/",
 
   // --- Privacy policy (privacy/index.html) --------------------------------
   // Developer / controller name to show in the policy (can be the studio name).
