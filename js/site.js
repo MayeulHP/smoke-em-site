@@ -1,6 +1,6 @@
-/* Fills the placeholders from config.js, the trailer (click to load), the
-   screenshot viewer and the year. No cookies, no trackers, no network calls
-   except YouTube once someone presses play on the trailer. */
+/* Fills the placeholders from config.js, the trailer, the screenshot viewer
+   and the year. No cookies, no trackers, no network calls (YouTube only if
+   trailerYoutubeId is set and someone presses play on the trailer). */
 (function () {
   "use strict";
   var C = window.SMOKEEM_CONFIG || {};
@@ -36,25 +36,32 @@
   // Year in the footer
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
-  // Trailer: privacy-friendly, the iframe exists only after a click.
+  // Trailer: the page ships a self-hosted <video> (video/smokeem-trailer.mp4). If trailerYoutubeId is
+  // set, it is replaced by a click-to-load YouTube player: nothing loads from YouTube before the click.
   var t = document.querySelector("[data-trailer]");
-  if (t) {
-    var btn = t.querySelector("button");
-    if (has("trailerYoutubeId")) {
-      t.classList.add("ready");
-      btn.disabled = false;
-      btn.addEventListener("click", function () {
-        var f = document.createElement("iframe");
-        f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(C.trailerYoutubeId) + "?autoplay=1&rel=0";
-        f.title = "Smoke'Em trailer";
-        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        f.allowFullscreen = true;
-        t.innerHTML = "";
-        t.appendChild(f);
-      });
-    } else {
-      btn.disabled = true;
+  if (t && has("trailerYoutubeId")) {
+    var poster = (t.querySelector("video") || {}).poster || "";
+    t.innerHTML = "";
+    if (poster) {
+      var pi = document.createElement("img");
+      pi.className = "px"; pi.src = poster; pi.alt = ""; pi.loading = "lazy";
+      t.appendChild(pi);
     }
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.setAttribute("aria-label", "Play the trailer (loads YouTube)");
+    btn.innerHTML = '<span class="play" aria-hidden="true"></span><span>Watch the trailer</span>';
+    t.appendChild(btn);
+    t.classList.add("ready");
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(C.trailerYoutubeId) + "?autoplay=1&rel=0";
+      f.title = "Smoke'Em trailer";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      t.innerHTML = "";
+      t.appendChild(f);
+    });
   }
 
   // Screenshot viewer

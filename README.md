@@ -13,9 +13,14 @@ press/index.html    press kit (fact sheet, descriptions, features, screenshots i
 privacy/index.html  privacy policy  → /privacy/ (same text as docs/privacy.md in the game repo; edit both)
 404.html            "Lost in the smoke"
 config.js           ALL the placeholders (see below)
-js/site.js          fills placeholders, trailer click-to-load, screenshot viewer
+js/site.js          fills placeholders, optional YouTube trailer swap, screenshot viewer
 css/style.css       the look (direction A "Vitres" + the PS1 jewel case in the hero)
-img/                screenshots (WebP, lossless) + og-placeholder.jpg
+img/hero.webp       hero background (1920 × 1080)
+img/shots/          screenshots: <name>.webp 1600 × 900 + <name>-t.webp 800 × 450 thumbnails
+img/og.jpg          share image (1200 × 630, from the store cover)
+img/trailer-poster.jpg  trailer poster frame
+video/              smokeem-trailer.mp4 (trailer v8, 720p30 H.264 + AAC, faststart, 24 MB)
+press/img/full/     full-size press screenshots; press/img/logo/ logo, key art, icon
 favicon.svg, favicon-32.png, apple-touch-icon.png
 .nojekyll           tells GitHub Pages to serve the files as they are
 ```
@@ -31,20 +36,20 @@ to see what is missing.
 | `studioName` | footer ©, press block |
 | `storeUrl` | top-bar Store button, hero button, footer |
 | `discordUrl` | top-bar Discord button, hero button, Discord band, footer |
-| `trailerYoutubeId` | the 16:9 trailer frame (only the ID, e.g. `dQw4w9WgXcQ`; loads youtube-nocookie.com on click) |
+| `trailerYoutubeId` | optional: replaces the self-hosted trailer with a click-to-load youtube-nocookie.com player (then add YouTube back to privacy section 13) |
 | `contactEmail` | press block |
 | `releaseDate`, `price`, `platforms` | hero line, fact sheet, press block |
-| `pressKitUrl` | Press kit button (now `press/`, the press kit page; TODO there: full-size screenshots, logo, key art, trailer) |
-| `privacyDeveloperName`, `privacyLastUpdated` | unused (the policy text is written in privacy/index.html) |
+| `pressKitUrl` | Press kit button (`press/`, the press kit page) |
+| `privacyDeveloperName`, `privacyLastUpdated` | unused (the policy text and its date are written in privacy/index.html) |
 
-Things that are NOT in `config.js` (search the HTML for `PLACEHOLDER`):
+Things that are NOT in `config.js`:
 
 - **Share preview** (`<meta property="og:…">` / `twitter:` in `index.html`): absolute URLs to
-  `https://smokeem-vr.com/…`; replace
-  `img/og-placeholder.jpg` with real key art (1200 × 630).
-- **Screenshots**: `img/*.webp` are the game's 576 × 360 menu cards. Drop in better captures
-  (1920 × 1080, with the PSX post pass) under the same names, or edit the `src` in `index.html`.
-  They are shown with `image-rendering: pixelated`, so keep them unfiltered.
+  `https://smokeem-vr.com/img/og.jpg` (1200 × 630).
+- **Screenshots**: `img/shots/`. Exported with nearest-neighbour scaling and shown with
+  `image-rendering: pixelated`, so keep new ones unfiltered.
+- **Trailer**: `video/smokeem-trailer.mp4`. Keep it well under GitHub's 100 MB file limit; re-encode with
+  `ffmpeg -i master.mp4 -vf "fps=30,scale=1280:720:flags=lanczos,setsar=1" -c:v libx264 -preset slow -b:v 2300k (2 passes) -c:a aac -b:a 128k -movflags +faststart`.
 - **Japanese decor** (スモーケム, 煙に巻け。, mode katakana) is decoration only, always next to English.
   Have it checked by a Japanese speaker before a public launch.
 

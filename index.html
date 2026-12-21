@@ -4,26 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smoke'Em · VR drift and car combat for Meta Quest</title>
-<meta name="description" content="Smoke'Em is a night drift and car-combat game in VR for Meta Quest. You can play alone against bots or with up to four friends.">
+<meta name="description" content="Smoke'Em is a night drift and car-combat game in VR for Meta Quest, out now and free to play. You can play alone against bots or online with up to four players.">
 <meta name="theme-color" content="#0B0A0D">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- PLACEHOLDER (share preview): og:url / og:image / twitter:image below point at https://smokeem-vr.com/;
-     swap img/og-placeholder.jpg for real key art (1200 × 630). -->
+<!-- Share preview: absolute URLs to https://smokeem-vr.com/ (img/og.jpg is 1200 × 630, made from the store cover). -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Smoke'Em · Lose them in the smoke">
-<meta property="og:description" content="A night drift and car-combat game in VR for Meta Quest. Solo against bots or with up to four friends.">
+<meta property="og:description" content="A night drift and car-combat game in VR, out now on Meta Quest and free to play. Solo against bots or online with up to four players.">
 <meta property="og:url" content="https://smokeem-vr.com/">
-<meta property="og:image" content="https://smokeem-vr.com/img/og-placeholder.jpg">
+<meta property="og:image" content="https://smokeem-vr.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Smoke'Em · Lose them in the smoke">
-<meta name="twitter:description" content="A night drift and car-combat game in VR for Meta Quest.">
-<meta name="twitter:image" content="https://smokeem-vr.com/img/og-placeholder.jpg">
+<meta name="twitter:description" content="A night drift and car-combat game in VR, out now on Meta Quest.">
+<meta name="twitter:image" content="https://smokeem-vr.com/img/og.jpg">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="preload" as="image" href="img/neoosaka.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 <script src="config.js" defer></script>
 <script src="js/site.js" defer></script>
@@ -42,7 +41,7 @@
     </nav>
     <div class="actions">
       <a class="btn small discord-top" data-link="discordUrl" href="#discord">Discord</a>
-      <a class="btn small primary" data-link="storeUrl" href="#top">Store</a>
+      <a class="btn small primary" data-link="storeUrl" href="#top">Get it free</a>
     </div>
   </div>
 </header>
@@ -50,16 +49,16 @@
 <main id="main">
 <!-- 1 · HERO -->
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <img class="hero-bg px" src="img/neoosaka.webp" alt="" width="576" height="360" fetchpriority="high">
+  <img class="hero-bg px" src="img/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
   <div class="wrap hero-grid">
     <div class="kana" aria-hidden="true">スモーケム</div>
     <div class="glass">
-      <span class="tape">VR · Meta Quest</span>
+      <span class="tape">Out now on Meta Quest</span>
       <h1 id="hero-title">Lose them<br>in the smoke</h1>
       <span class="slogan-jp" lang="ja" aria-hidden="true">煙に巻け。</span>
-      <p class="pitch">A night drift and car-combat game in VR. Play alone against bots or with up to four friends.</p>
+      <p class="pitch">A night drift and car-combat game in VR. Play alone against bots or online with up to four players. It is free to play.</p>
       <div class="cta">
-        <a class="btn primary" data-link="storeUrl" href="#top">Get it on Meta Quest</a>
+        <a class="btn primary" data-link="storeUrl" href="#top">Get it free on Meta Quest</a>
         <a class="btn" data-link="discordUrl" href="#discord">Join the Discord</a>
       </div>
       <p class="platforms"><span data-text="platforms">PLATFORMS TODO</span> · seated VR</p>
@@ -68,7 +67,7 @@
       <div class="jewel">
         <div class="spine"><span>SMOKE<em>'</em>EM</span><span>SMKM-01986</span></div>
         <div class="cover">
-          <img class="px" src="img/midnightrun.webp" alt="" width="576" height="360">
+          <img class="px" src="img/shots/deadmall-t.webp" alt="" width="800" height="450">
           <div class="strip"><span>VR DRIFT + COMBAT</span><span>1-4P</span></div>
           <div class="ttl">SMOKE'EM<small>MIDNIGHT EDITION</small></div>
           <div class="strip"><span>NIGHT / 12AM-5AM</span><span>DISC 1</span></div>
@@ -79,18 +78,15 @@
   </div>
 </section>
 
-<!-- 2 · TRAILER -->
+<!-- 2 · TRAILER (self-hosted MP4, 720p30; if trailerYoutubeId is set in config.js, js/site.js swaps in the click-to-load YouTube player) -->
 <section class="trailer" aria-labelledby="trailer-title">
   <div class="wrap">
     <h2 class="sr" id="trailer-title">Trailer</h2>
-    <!-- Trailer: set trailerYoutubeId in config.js. Nothing loads from YouTube until the visitor presses play. -->
     <div class="trailer-frame" data-trailer>
-      <img class="px" src="img/driftbattle.webp" alt="" width="576" height="360" loading="lazy">
-      <button type="button" aria-label="Play the trailer (loads YouTube)">
-        <span class="play" aria-hidden="true"></span>
-        <span>Watch the trailer</span>
-        <span class="note">TRAILER TODO · trailerYoutubeId in config.js</span>
-      </button>
+      <video controls preload="none" playsinline poster="img/trailer-poster.jpg" width="1280" height="720" aria-label="Smoke'Em trailer">
+        <source src="video/smokeem-trailer.mp4" type="video/mp4">
+        <a href="video/smokeem-trailer.mp4">Watch the trailer (MP4)</a>
+      </video>
     </div>
   </div>
 </section>
@@ -107,19 +103,19 @@
         <span class="kana" aria-hidden="true">ハンドル</span>
         <span class="num">01</span>
         <h3>Hands on the wheel</h3>
-        <p>Steer with your own hands on the wheel. The car feels heavy and grounded, and drifts are easy to start and to hold.</p>
+        <p>Steer with your own hands on the wheel, with Touch controllers or bare hands. The car feels heavy and grounded, and drifts are easy to start and to hold.</p>
       </article>
       <article class="pillar glass">
         <span class="kana" aria-hidden="true">マド</span>
         <span class="num">02</span>
         <h3>Window down, gun out</h3>
-        <p>The driver shoots one-handed out of the window, with a few guns and grenades to choose from. Your tyre smoke also makes you harder to hit.</p>
+        <p>Hold the gun in your hand and shoot out of the window. You pull grenade pins with your teeth, and a cigarette patches up the car. The windows stop bullets until they break.</p>
       </article>
       <article class="pillar glass">
         <span class="kana" aria-hidden="true">トモダチ</span>
         <span class="num">03</span>
         <h3>Bring a friend</h3>
-        <p>Play online with up to four friends and proximity voice chat. A friend can ride in the passenger seat and shoot while you drive.</p>
+        <p>Find a public game or invite your Quest friends, and talk with proximity voice chat. A friend can ride in the passenger seat and lean out of a broken window to shoot while you drive.</p>
       </article>
     </div>
   </div>
@@ -134,24 +130,24 @@
     </div>
     <div class="modes">
       <article class="mode">
-        <div class="pic"><img class="px" src="img/driftbattle.webp" alt="A car sliding sideways through a neon-lit corner in Drift Battle" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ドリフトバトル</span></div>
+        <div class="pic"><img class="px" src="img/shots/drift-t.webp" alt="A car drifting in a cloud of tyre smoke under a red torii gate on a wet street" width="800" height="450" loading="lazy"><span class="kana" aria-hidden="true">ドリフトバトル</span></div>
         <div class="band"><h3>Drift Battle</h3><p>Two-minute rounds against friends or bots. The longer you keep drifting without crashing, the more points you score.</p></div>
       </article>
       <article class="mode featured">
         <span class="flag">The main event</span>
-        <div class="pic"><img class="px" src="img/midnightrun.webp" alt="A pack of hunter cars sliding towards the player in Midnight Run" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ミッドナイトラン</span></div>
-        <div class="band"><h3>Midnight Run</h3><p>A roguelike night from 12 AM to dawn. Every hour you fight a pack of hunter bots in a new arena and pick an upgrade when you win. The boss comes out at 5 AM.</p></div>
+        <div class="pic"><img class="px" src="img/shots/deadmall-t.webp" alt="Two hunter cars sliding across the Dead Mall car park" width="800" height="450" loading="lazy"><span class="kana" aria-hidden="true">ミッドナイトラン</span></div>
+        <div class="band"><h3>Midnight Run</h3><p>Survive the night from 12 AM to dawn. Every hour, hunter cars jump into the arena over its wall. You pick an upgrade card after each hour, and a boss comes at 5 AM.</p></div>
       </article>
       <article class="mode">
-        <div class="pic"><img class="px" src="img/nightdrive.webp" alt="A mountain road at night winding into the fog in Night Drive" width="576" height="360" loading="lazy"><span class="kana" aria-hidden="true">ナイトドライブ</span></div>
-        <div class="band"><h3>Night Drive</h3><p>An endless mountain road with tunnels, bridges, sleeping villages and jazz on the radio. There is no clock and there are no guns.</p></div>
+        <div class="pic"><img class="px" src="img/shots/leanout-t.webp" alt="The passenger fires an AK out of the window at a car on a mountain road" width="800" height="450" loading="lazy"><span class="kana" aria-hidden="true">コントラクト</span></div>
+        <div class="band"><h3>Contracts</h3><p>Take out target cars on an endless night road, alone or with a crew. Their escorts and the police come after you. The endless run is ranked by points.</p></div>
       </article>
     </div>
-    <p class="more-modes">Also: <b>Free Drive</b>, <b>Last Stand</b> (three lives, last car rolling) and the <b>Gentleman's Race</b> (three laps, no guns, a full pack of cigarettes, and a ghost of your best lap).</p>
+    <p class="more-modes">Under more game modes: <b>Cruise</b> (drive the night road or the tracks with no clock), <b>First Shift</b> (the tutorial), <b>Last Stand</b> (three lives, last car rolling) and the <b>Gentleman's Race</b> (three laps, no guns, a full pack of cigarettes and a ghost of your best lap).</p>
   </div>
 </section>
 
-<!-- 5 · SCREENSHOTS (placeholders: in-game cards at 576 × 360; swap for 1920 × 1080 captures, same file names or update the src) -->
+<!-- 5 · SCREENSHOTS (img/shots/<name>.webp 1600 × 900 for the viewer, <name>-t.webp 800 × 450 thumbnails; nearest-neighbour scaling) -->
 <section id="screens" aria-labelledby="screens-title" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
@@ -159,14 +155,17 @@
       <h2 id="screens-title">Where you'll be sliding<span class="kana" aria-hidden="true">コース</span></h2>
     </div>
     <div class="shots">
-      <figure><a class="shot-link" href="img/neoosaka.webp" data-caption="Neo Osaka: a neon city loop, a torii over the straight and one tight hairpin."><img class="px" src="img/neoosaka.webp" alt="Neo Osaka: a city street under a torii gate at dusk" width="576" height="360" loading="lazy"></a><figcaption><b>Neo Osaka</b>A neon city loop and one tight hairpin.</figcaption></figure>
-      <figure><a class="shot-link" href="img/deadmall.webp" data-caption="Dead Mall: the car park of an empty mall at night, where you can drift anywhere."><img class="px" src="img/deadmall.webp" alt="Dead Mall: an empty mall car park lit by sodium lamps" width="576" height="360" loading="lazy"></a><figcaption><b>Dead Mall</b>An empty car park at night where you can drift anywhere.</figcaption></figure>
-      <figure><a class="shot-link" href="img/lookoutpass.webp" data-caption="Lookout Pass: two kilometres of mountain road, hairpins, a tunnel and a dam."><img class="px" src="img/lookoutpass.webp" alt="Lookout Pass: a hairpin on a mountain road above a valley town" width="576" height="360" loading="lazy"></a><figcaption><b>Lookout Pass</b>Two kilometres of touge, a tunnel and a dam.</figcaption></figure>
-      <figure><a class="shot-link" href="img/railyard.webp" data-caption="Rail Yard: a freight yard cut in two by the main line. Mind the train."><img class="px" src="img/railyard.webp" alt="Rail Yard: a freight train passing under a footbridge in a misty yard" width="576" height="360" loading="lazy"></a><figcaption><b>Rail Yard</b>Beat the freight train to the crossing.</figcaption></figure>
-      <figure><a class="shot-link" href="img/hangarrow.webp" data-caption="Hangar Row: a closed airfield. The wrecked plane's wing is a ramp."><img class="px" src="img/hangarrow.webp" alt="Hangar Row: a car in the air off the wing of a wrecked plane" width="576" height="360" loading="lazy"></a><figcaption><b>Hangar Row</b>The wrecked plane's wing is a ramp.</figcaption></figure>
-      <figure><a class="shot-link" href="img/towerpark.webp" data-caption="Tower Park: a gutted multi-storey car park on two levels, with a car lift."><img class="px" src="img/towerpark.webp" alt="Tower Park: a collapsed car park ramp under a red P sign" width="576" height="360" loading="lazy"></a><figcaption><b>Tower Park</b>Two levels, ramps and a car lift.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/drift.webp" data-caption="Neo Osaka: a drift under the torii on a wet street."><img class="px" src="img/shots/drift-t.webp" alt="A car drifting in a cloud of tyre smoke under a red torii gate on a wet street" width="800" height="450" loading="lazy"></a><figcaption><b>Neo Osaka</b>A neon city loop and one tight hairpin.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/containeryard.webp" data-caption="Container Yard: a chase between the containers in the rain."><img class="px" src="img/shots/containeryard-t.webp" alt="Cars with their headlights on racing between stacked shipping containers on a wet road" width="800" height="450" loading="lazy"></a><figcaption><b>Container Yard</b>A loop between walls of shipping containers.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/deadmall.webp" data-caption="Dead Mall: the car park of an empty mall at night, where you can drift anywhere."><img class="px" src="img/shots/deadmall-t.webp" alt="Two cars sliding across an empty car park, with tyre marks on the ground" width="800" height="450" loading="lazy"></a><figcaption><b>Dead Mall</b>An empty car park at night where you can drift anywhere.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/towerpark.webp" data-caption="Tower Park: a gutted multi-storey car park on two levels, with a car lift."><img class="px" src="img/shots/towerpark-t.webp" alt="Two cars drifting between the pillars of a dark car park deck" width="800" height="450" loading="lazy"></a><figcaption><b>Tower Park</b>Two levels, ramps and a car lift.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/hangarrow.webp" data-caption="Hangar Row: a closed airfield. The wrecked plane's wing is a ramp."><img class="px" src="img/shots/hangarrow-t.webp" alt="A car in the air above a closed airfield at night, the city behind it" width="800" height="450" loading="lazy"></a><figcaption><b>Hangar Row</b>The wrecked plane's wing is a ramp.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/nightroad.webp" data-caption="The night road in the rain: two cars drift side by side above their reflections."><img class="px" src="img/shots/nightroad-t.webp" alt="Two cars drifting side by side on a wet mountain road, their lights reflected in the rain" width="800" height="450" loading="lazy"></a><figcaption><b>Night road</b>Rain on the endless road of Contracts and Cruise.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/driverseat.webp" data-caption="The driver's seat on the night road, with a red car sliding in ahead."><img class="px" src="img/shots/driverseat-t.webp" alt="The driver's view of the dashboard and steering wheel, a red car sliding ahead" width="800" height="450" loading="lazy"></a><figcaption><b>Driver's seat</b>Your hands on the wheel, a car sliding in ahead.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/gunfight.webp" data-caption="A gunfight in Tower Park, seen from the seat through a cracked windscreen."><img class="px" src="img/shots/gunfight-t.webp" alt="A gloved hand fires a gun at a cracked windscreen, the cabin lit by the shot" width="800" height="450" loading="lazy"></a><figcaption><b>Gunfight</b>A gun in your hand and a cracked windscreen.</figcaption></figure>
+      <figure><a class="shot-link" href="img/shots/crew.webp" data-caption="Two players share one car online, one driving and one shooting."><img class="px" src="img/shots/crew-t.webp" alt="A driver and a passenger side by side, the passenger firing a rifle" width="800" height="450" loading="lazy"></a><figcaption><b>Crew</b>Two players share one car online.</figcaption></figure>
     </div>
-    <p class="wip">Work-in-progress captures from the game's menu cards.</p>
+    <p class="wip">Frames from in-game replays.</p>
   </div>
 </section>
 
@@ -180,17 +179,17 @@
     <dl class="facts">
       <div><dt>Platform</dt><dd><span data-text="platforms">PLATFORMS TODO</span></dd></div>
       <div><dt>Play</dt><dd>Seated VR · Touch controllers or hand tracking</dd></div>
-      <div><dt>Players</dt><dd>Solo against bots, or up to 4 online (plus a spectator)</dd></div>
-      <div><dt>Online</dt><dd>Host and join with a 6-character code · proximity voice chat</dd></div>
-      <div><dt>Crews</dt><dd>One per car, or a driver and a passenger sharing one</dd></div>
-      <div><dt>Cars</dt><dd>4 to drive, rear-wheel or all-wheel drive</dd></div>
-      <div><dt>Places</dt><dd>7 tracks and arenas, plus an endless road</dd></div>
+      <div><dt>Players</dt><dd>Solo against bots, or up to 4 online</dd></div>
+      <div><dt>Online</dt><dd>Public matchmaking, Quest invites or a 6-character code · proximity voice chat</dd></div>
+      <div><dt>Crews</dt><dd>One per car, or a driver and a passenger sharing one and swapping seats</dd></div>
+      <div><dt>Cars</dt><dd>4 to drive: the Hatchback, Salaryman, Gravel and Detroit</dd></div>
+      <div><dt>Places</dt><dd>8 tracks and arenas, plus an endless night road</dd></div>
       <div><dt>Weapons</dt><dd>Pistol, Uzi, sawed-off, AK, pump-action, grenades</dd></div>
       <div><dt>Radio</dt><dd>An in-car radio with several stations, drum &amp; bass to jazz fusion</dd></div>
-      <div><dt>Look</dt><dd>PS1-style night rendering, built for standalone Quest</dd></div>
+      <div><dt>Look</dt><dd>PS1-style nights with rain, wet roads and sodium lamps, built for standalone Quest</dd></div>
       <div><dt>Comfort</dt><dd>No camera shake · optional vignette and rest frame</dd></div>
-      <div><dt>Shop</dt><dd>Cosmetics only, bought with coins you earn by playing. No pay-to-win.</dd></div>
-      <div><dt>Release</dt><dd><span data-text="releaseDate">RELEASE DATE TODO</span></dd></div>
+      <div><dt>Shop</dt><dd>Cosmetics only, with new items each week. Coins are earned by playing or bought in packs. Nothing in the shop makes you stronger.</dd></div>
+      <div><dt>Released</dt><dd><span data-text="releaseDate">RELEASE DATE TODO</span></dd></div>
       <div><dt>Price</dt><dd><span data-text="price">PRICE TODO</span></dd></div>
     </dl>
   </div>
@@ -203,7 +202,7 @@
   <div class="wrap">
     <div class="grow">
       <h2 id="discord-title">Join the Discord</h2>
-      <p>Playtests, devlogs and a straight line to the developer. Tell us what made you spin.</p>
+      <p>Updates, devlogs and a straight line to the developer. Tell us what made you spin.</p>
     </div>
     <a class="btn" data-link="discordUrl" href="#discord">Join the Discord</a>
   </div>
@@ -222,7 +221,7 @@
         <ul>
           <li><b>Developer</b><span data-text="studioName">STUDIO NAME</span>, a one-person studio</li>
           <li><b>Platform</b><span data-text="platforms">PLATFORMS TODO</span></li>
-          <li><b>Release</b><span data-text="releaseDate">RELEASE DATE TODO</span></li>
+          <li><b>Released</b><span data-text="releaseDate">RELEASE DATE TODO</span></li>
           <li><b>Price</b><span data-text="price">PRICE TODO</span></li>
           <li><b>Players</b>1 offline · up to 4 online</li>
           <li><b>Genre</b>VR drifting, car combat</li>
@@ -230,7 +229,7 @@
       </div>
       <div class="glass">
         <h3>Press kit &amp; e-mail</h3>
-        <p>Facts, descriptions and screenshots on one page. For keys, interviews or anything else, write to us.</p>
+        <p>Facts, descriptions, full-size screenshots, the logo and the trailer on one page. For interviews or anything else, write to us.</p>
         <div class="cta">
           <a class="btn primary" data-link="pressKitUrl" href="#press">Press kit</a>
         </div>
@@ -249,7 +248,7 @@
       <a data-link="discordUrl" href="#discord">Discord</a>
       <a data-link="storeUrl" href="#top">Meta Quest Store</a>
     </nav>
-    <p class="fine">Smoke'Em is in development; everything shown is work in progress. This site uses no cookies, no trackers and no analytics. Meta Quest is a trademark of Meta Platforms, Inc.</p>
+    <p class="fine">This site uses no cookies, no trackers and no analytics. Meta Quest is a trademark of Meta Platforms, Inc.</p>
   </div>
 </footer>
 

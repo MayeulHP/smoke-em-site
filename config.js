@@ -17,15 +17,16 @@ window.SMOKEEM_CONFIG = {
   // Permanent Discord invite (no expiry, no use limit), e.g. "https://discord.gg/xxxxxxx"
   discordUrl: "https://discord.gg/Kp42RQdVQG",
 
-  // YouTube video ID of the trailer, e.g. "dQw4w9WgXcQ" (the part after watch?v=).
-  // Loaded from youtube-nocookie.com only when the visitor clicks play.
+  // The trailer plays from the site itself (video/smokeem-trailer.mp4). Optional: a YouTube video ID,
+  // e.g. "dQw4w9WgXcQ" (the part after watch?v=), replaces it with a click-to-load youtube-nocookie.com
+  // player. If you set it, add YouTube back to section 13 of the privacy policy.
   trailerYoutubeId: null,
 
   // Public contact address (press + privacy requests), e.g. "hello@example.com"
   contactEmail: "support@smokeem-vr.com",
 
-  // Release date or window, e.g. "Early 2027" or "12 March 2027"
-  releaseDate: "December 2026",
+  // Release date (released on the Meta Horizon Store on 21 December 2026)
+  releaseDate: "21 December 2026",
 
   // Price, e.g. "$14.99" or "Free during alpha"
   price: "Free to play",
@@ -41,5 +42,5 @@ window.SMOKEEM_CONFIG = {
   // Developer / controller name to show in the policy (can be the studio name).
   privacyDeveloperName: "Mayeul Hechinger--Pascot",
   // Date the policy was last changed, e.g. "1 December 2026"
-  privacyLastUpdated: "1 December 2026"
+  privacyLastUpdated: "21 December 2026"
 };
