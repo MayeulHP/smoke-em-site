@@ -19,7 +19,7 @@ img/hero.webp       hero background (1920 × 1080)
 img/shots/          screenshots: <name>.webp 1600 × 900 + <name>-t.webp 800 × 450 thumbnails
 img/og.jpg          share image (1200 × 630, from the store cover)
 img/trailer-poster.jpg  trailer poster frame
-video/              smokeem-trailer.mp4 (trailer v8, 720p30 H.264 + AAC, faststart, 24 MB)
+video/              smokeem-trailer.mp4 (trailer v9 = v8 with one gesture pixelated, 720p30 H.264 + AAC, faststart, 24 MB)
 press/img/full/     full-size press screenshots; press/img/logo/ logo, key art, icon
 favicon.svg, favicon-32.png, apple-touch-icon.png
 .nojekyll           tells GitHub Pages to serve the files as they are
