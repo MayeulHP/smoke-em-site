@@ -15,7 +15,7 @@ window.SMOKEEM_CONFIG = {
   storeUrl: "https://www.meta.com/experiences/smokeem/2568824286972418/",
 
   // Permanent Discord invite (no expiry, no use limit), e.g. "https://discord.gg/xxxxxxx"
-  discordUrl: "https://discord.gg/Kp42RQdVQG",
+  discordUrl: "https://discord.gg/GcPyeHhrAc",
 
   // The trailer plays from the site itself (video/smokeem-trailer.mp4). Optional: a YouTube video ID,
   // e.g. "dQw4w9WgXcQ" (the part after watch?v=), replaces it with a click-to-load youtube-nocookie.com
