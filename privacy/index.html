@@ -29,7 +29,7 @@
   <article class="glass">
     <span class="tape">Privacy</span>
     <h1 style="margin-top:16px">Privacy policy</h1>
-    <p class="meta">Last updated: 28 December 2026</p>
+    <p class="meta">Last updated: 31 December 2026</p>
     <p>Smoke'Em is a VR driving game for Meta Quest. This page explains what data the game and its website use, why, who else handles it, how long it is kept and how you control it.</p>
     <p class="summary"><strong>Short version:</strong> play stats, high scores and ghost laps are off until you say yes. We never record your voice. Your in-game cash and purchases are kept on our game server so you don't lose them. You can delete your online data from the game (Settings → Privacy) or by email, for free.</p>
     <h2 id="delete">How to delete your data</h2>
@@ -57,11 +57,13 @@
       <li><strong>Unexpected ends:</strong> if the game stopped without being closed normally, the next start sends the reason the headset gives (for example a crash or not enough memory), the mode and track you were in, whether you played offline, hosted or joined, the code of the last error, the game version and your headset model.</li>
       <li><strong>Frame rate:</strong> how smoothly each round ran (frame times, number of slow frames and freezes), how long it was measured, with the mode, track, number of cars, whether you played offline, hosted or joined, the screen's refresh rate, the display options that affect it, the game version and your headset model.</li>
       <li><strong>Cosmetics:</strong> which cosmetic item you equip or buy with in-game cash, and its price in cash.</li>
+      <li><strong>Shop:</strong> whether you open the shop pages and the cash page (and which button you opened it from), and whether a purchase with real money was started, cancelled, failed or completed, and for which pack. We never send its price, its purchase id or your payment details with play stats.</li>
       <li><strong>Unity's standard data</strong> that comes with the analytics service: device and operating system details (model, OS version, memory, screen), the app's start and end, and a country estimated by Unity from your connection. We do not receive your IP address.</li>
     </ul>
     <p>These events are tied to a random ID created on your headset (and, if you play online, your Unity player ID, see section 4). They do not contain your name, your email or your voice.</p>
     <p>If you said yes before errors, unexpected ends and frame rate were added to this list, the game asks you once more. They are not collected unless you say yes. If you say no, nothing else changes. You can turn these three on or off at any time in <strong>Settings → Privacy → Errors and frame rate</strong>. Turning them off stops their collection; to have the ones already sent deleted, turn play stats off (see section 10).</p>
-    <p><strong>Why:</strong> to learn which modes, tracks and settings people play, where the game is too hard or too easy, what to build next, and which errors, crashes and slowdowns to fix. We do not sell this data or use it for advertising.</p>
+    <p>The <strong>Shop</strong> line was added on 31 December 2026. It applies to everyone who has play stats on, including players who said yes before that date. Turn play stats off to stop it.</p>
+    <p><strong>Why:</strong> to learn which modes, tracks and settings people play, where the game is too hard or too easy, how the shop is used, what to build next, and which errors, crashes and slowdowns to fix. We do not sell this data or use it for advertising.</p>
     <p><strong>Legal basis:</strong> your consent. You can withdraw it at any time (see section 10).</p>
     <h2>3. High scores and ghost laps (only with play stats on)</h2>
     <p>When play stats are on, the game also uses Unity's online services for scores:</p>
@@ -144,7 +146,7 @@
     <h3>In-app purchases</h3>
     <ul>
       <li><strong>What we receive:</strong> the cash packs on sale and their price in your currency, and, when you buy one, the purchase id and the pack (SKU). Meta handles the payment; we never see your card, payment details, address or billing name.</li>
-      <li><strong>What we use it for:</strong> to add the cash you paid for. Our server sends Meta your Meta user ID, a one-time proof from your headset and the purchase, checks that the purchase is yours and not yet used, adds the cash to your account and marks the purchase as used (consumed) with Meta. A purchase whose cash never arrived (for example the game closed) is found again the next time you start the game.</li>
+      <li><strong>What we use it for:</strong> to add the cash you paid for. Our server sends Meta your Meta user ID, a one-time proof from your headset and the purchase, checks that the purchase is yours and not yet used, adds the cash to your account and marks the purchase as used (consumed) with Meta. A purchase whose cash never arrived (for example the game closed) is found again the next time you start the game. If play stats are on, how the purchase ended is also counted (section 2).</li>
       <li><strong>Who else sees it:</strong> Meta (the seller) and Unity (which runs our server and stores the record).</li>
       <li><strong>Where and how long:</strong> a purchase record (purchase id, pack, amount of cash, your Unity player ID and your Meta user ID) is kept on our server in Unity Cloud Save as long as French law requires us to keep accounting records (up to 10 years), so that a purchase is never added twice.</li>
       <li><strong>How to delete it:</strong> <strong>Delete my online data</strong> deletes your cash and account; the purchase record itself is kept for the legal period above, then deleted. Meta keeps its own purchase history under Meta's policies.</li>
