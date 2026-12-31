@@ -79,11 +79,12 @@
     <h2>5. Cash, cosmetics and cash packs</h2>
     <p>In-game cash ("cash" below) and the cosmetics you buy with it are kept on our game server, so they can't be lost or faked and come back after a reinstall. This works whether play stats are on or off.</p>
     <ul>
-      <li><strong>What is stored:</strong> your cash balance, the cosmetics you own, technical ids of the cash changes the game sent (so none counts twice) and the totals you earned, spent and bought. This is saved in Unity Cloud Save under your Unity player ID.</li>
+      <li><strong>What is stored:</strong> your cash balance, the cosmetics you own, technical ids of the cash changes the game sent (so none counts twice), the totals you earned, spent and bought, and your last 100 purchases with cash (what, its price and when). This is saved in Unity Cloud Save under your Unity player ID.</li>
       <li><strong>Buying cash:</strong> cash packs are sold by Meta in the Meta Horizon Store. Meta handles the payment and we never see your payment details. To add the cash, our server sends Meta your <strong>Meta user ID</strong>, a one-time proof from your headset and the purchase id, to check the purchase and mark it as used. We keep the purchase id, the pack, the amount of cash and the Unity player ID it was added to, so a purchase is never added twice.</li>
+      <li><strong>What players like:</strong> we count what is bought with cash, also separately for players who bought a cash pack, to decide what to make next. We keep only totals from this. You can object by email (section 11).</li>
       <li><strong>Fair play:</strong> cash gains above normal limits are capped, and the capped amounts are logged by our server so we can spot cheating.</li>
     </ul>
-    <p><strong>Legal bases:</strong> providing the cash and items you earned or paid for (contract); keeping purchase records (legal obligation); capping and logging suspicious cash gains (our legitimate interest in a fair game).</p>
+    <p><strong>Legal bases:</strong> providing the cash and items you earned or paid for (contract); keeping purchase records (legal obligation); capping and logging suspicious cash gains (our legitimate interest in a fair game); counting what is bought (our legitimate interest in making things players like).</p>
     <h2>6. Online play, voice chat and reporting</h2>
     <ul>
       <li><strong>Online games</strong> run through Unity's Relay and Sessions services, which handle your connection details (such as your IP address) to connect you to the other players.</li>
@@ -146,7 +147,7 @@
     <h3>In-app purchases</h3>
     <ul>
       <li><strong>What we receive:</strong> the cash packs on sale and their price in your currency, and, when you buy one, the purchase id and the pack (SKU). Meta handles the payment; we never see your card, payment details, address or billing name.</li>
-      <li><strong>What we use it for:</strong> to add the cash you paid for. Our server sends Meta your Meta user ID, a one-time proof from your headset and the purchase, checks that the purchase is yours and not yet used, adds the cash to your account and marks the purchase as used (consumed) with Meta. A purchase whose cash never arrived (for example the game closed) is found again the next time you start the game. If play stats are on, how the purchase ended is also counted (section 2).</li>
+      <li><strong>What we use it for:</strong> to add the cash you paid for. Our server sends Meta your Meta user ID, a one-time proof from your headset and the purchase, checks that the purchase is yours and not yet used, adds the cash to your account and marks the purchase as used (consumed) with Meta. A purchase whose cash never arrived (for example the game closed) is found again the next time you start the game. If play stats are on, how the purchase ended is also counted (section 2). The record is also used to count what players who bought cash spend it on (section 5).</li>
       <li><strong>Who else sees it:</strong> Meta (the seller) and Unity (which runs our server and stores the record).</li>
       <li><strong>Where and how long:</strong> a purchase record (purchase id, pack, amount of cash, your Unity player ID and your Meta user ID) is kept on our server in Unity Cloud Save as long as French law requires us to keep accounting records (up to 10 years), so that a purchase is never added twice.</li>
       <li><strong>How to delete it:</strong> <strong>Delete my online data</strong> deletes your cash and account; the purchase record itself is kept for the legal period above, then deleted. Meta keeps its own purchase history under Meta's policies.</li>
